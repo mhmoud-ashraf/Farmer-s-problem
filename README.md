@@ -2,7 +2,7 @@
 
 How should a farmer divide 500 acres among wheat, corn, and sugar beets before knowing the harvest? This two-stage stochastic linear program uses Python and Gurobi to compare a single planting plan with plans chosen after learning the yields.
 
-Developed for **IE 3051: Large-Scale and Computational Optimization** at the University of Pittsburgh, Spring 2024 · Assignment 1, Problem 2.
+Developed for **IE 3051: Large-Scale and Computational Optimization** at the University of Pittsburgh, Spring 2024.
 
 ## What is a perfect forecast worth?
 
