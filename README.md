@@ -6,7 +6,7 @@ Developed for **IE 3051: Large-Scale and Computational Optimization** at the Uni
 
 ## What is a perfect forecast worth?
 
-The optimal planting plan earns **\$108,390** in expected profit. Knowing the yields before planting would raise expected profit to **\$115,405.56**, a gain of **\$7,015.56**.
+The optimal planting plan earns **\$108,390** in expected profit. Knowing the yields before planting would raise expected profit to **\$115,405.56**, a gain of **\$7,015.56**. This is the expected value of perfect information (EVPI): the probability-weighted profit with advance knowledge of yields minus the expected profit of the shared planting plan.
 
 | Information at planting | Wheat (acres) | Corn (acres) | Sugar beets (acres) | Profit |
 | --- | ---: | ---: | ---: | ---: |
@@ -45,7 +45,15 @@ Here, `expected` means the average yield is known in advance. The stochastic mod
 
 **Before planting**, the farmer chooses continuous acreage for each crop, subject to the 500-acre limit. Planting costs are paid once.
 
-**After harvest**, the farmer can buy grain to meet feed requirements and sell surplus production. For example, the shared plan puts 80 acres into corn. The farm needs 240 tons. An optimistic harvest produces 288 tons, leaving 48 to sell. A pessimistic harvest produces 192 tons, requiring a purchase of 48.
+**After harvest**, the farmer can buy grain to meet feed requirements and sell surplus production. The table shows how these decisions adapt while acreage stays fixed at 170 acres of wheat, 80 of corn, and 250 of sugar beets.
+
+| Harvest | Wheat sold (tons) | Corn trade (tons) | Sugar beets sold (tons) | Profit with the shared acreage |
+| --- | ---: | ---: | ---: | ---: |
+| Optimistic | 310 | Sell 48 | 6,000 | \$167,000 |
+| Average | 225 | None | 5,000 | \$109,350 |
+| Pessimistic | 140 | Buy 48 | 4,000 | \$48,820 |
+
+All three profits include the same \$108,900 planting cost. Their mean is \$108,390. These are **not** the perfect-information profits above: the farmer is adapting purchases and sales, not replanting after seeing the yields.
 
 | Input | Wheat | Corn | Sugar beets |
 | --- | ---: | ---: | ---: |
